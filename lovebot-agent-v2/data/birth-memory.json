@@ -1,0 +1,48 @@
+{
+  "version": 4,
+  "timestamp": "2026-01-10T05:18:27.541Z",
+  "progress": {
+    "1": {
+      "currentTask": 1,
+      "completedTasks": 1,
+      "status": "completed",
+      "taskResults": [
+        "success"
+      ],
+      "lastUpdated": "2026-01-10T05:18:03.380Z",
+      "zoneGlyphs": [
+        {
+          "glyph": "☌·Δ",
+          "root": "☌",
+          "operator": "·",
+          "state": "Δ",
+          "value": 0.7,
+          "interactions": 2,
+          "index": 0
+        }
+      ],
+      "experience": "perfect",
+      "experienceLabel": "Perfect",
+      "expType": "◯⌾Ω",
+      "expAmount": 1,
+      "glyphRoot": "◯",
+      "glyphOperator": "⌾",
+      "glyphState": "Ω",
+      "skill": "perception",
+      "completedAt": "2026-01-10T05:18:03.380Z",
+      "finalScore": {
+        "completed": 1,
+        "total": 1,
+        "percentage": 100
+      }
+    },
+    "_glyphs": {
+      "◯⌾Ω": 1,
+      "☌·Δ": 1
+    },
+    "_character": {
+      "class": "Novice",
+      "avatar": "🎭"
+    }
+  }
+}
